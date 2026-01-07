@@ -2,8 +2,8 @@
 <robot>
   <gazebo>
     
-    <plugin filename="libignition-gazebo6-mecanum-drive-system.so"
-      name="ignition::gazebo::systems::MecanumDrive"> 
+<plugin filename="gz-sim-mecanum-drive-system"
+        name="gz::sim::systems::MecanumDrive">
       <!-- Topic for the command input -->
       <topic>/cmd_vel</topic> 
       
@@ -44,8 +44,8 @@
       <joint_name>front_right_wheel_joint</joint_name>
     </plugin>
 
-    <plugin filename="libignition-gazebo6-odometry-publisher-system.so"
-      name="ignition::gazebo::systems::OdometryPublisher">
+<plugin filename="gz-sim-odometry-publisher-system"
+        name="gz::sim::systems::OdometryPublisher">
             <odom_topic>odom</odom_topic>
             <tf_topic>tf</tf_topic>
             <frame_id>odom</frame_id>

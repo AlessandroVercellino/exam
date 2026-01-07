@@ -135,6 +135,8 @@ def generate_launch_description():
         parameters=[
             {'robot_description': Command(['xacro', ' ', urdf_file_path]),
              'use_sim_time': LaunchConfiguration('use_sim_time')},
+             
+
         ],
         remappings=[
             ('/tf', 'tf'),
